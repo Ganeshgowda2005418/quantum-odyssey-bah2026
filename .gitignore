@@ -1,6 +1,18 @@
-data/raw/
-*.nc
-*.h5
-*.pt
-*.pth
-*.ckpt
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# Dataset
+data/sample/*.nc
+
+# Generated Frames
+data/frames/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store

@@ -1,7 +1,7 @@
 import xarray as xr
 import matplotlib.pyplot as plt
 
-file_path = "data/sample/goes19_ch13.nc"
+file_path = "data/sample/Frame1.nc"
 
 ds = xr.open_dataset(file_path)
 
